@@ -1,0 +1,432 @@
+{
+  "common": {
+    "loading": "Chargement...",
+    "error": "Erreur",
+    "success": "Succès",
+    "cancel": "Annuler",
+    "save": "Enregistrer",
+    "delete": "Supprimer",
+    "edit": "Modifier",
+    "add": "Ajouter",
+    "close": "Fermer",
+    "back": "Retour",
+    "next": "Suivant",
+    "previous": "Précédent",
+    "submit": "Soumettre",
+    "confirm": "Confirmer",
+    "yes": "Oui",
+    "no": "Non",
+    "search": "Rechercher",
+    "filter": "Filtrer",
+    "sort": "Trier",
+    "refresh": "Actualiser",
+    "export": "Exporter",
+    "import": "Importer",
+    "download": "Télécharger",
+    "upload": "Téléverser",
+    "view": "Voir",
+    "details": "Détails",
+    "settings": "Paramètres",
+    "profile": "Profil",
+    "logout": "Déconnexion",
+    "login": "Connexion",
+    "register": "S'inscrire",
+    "dashboard": "Tableau de bord",
+    "projects": "Projets",
+    "tasks": "Tâches",
+    "team": "Équipe",
+    "analytics": "Analyses",
+    "chat": "Chat",
+    "timeTracking": "Suivi du temps",
+    "notifications": "Notifications"
+  },
+  "navigation": {
+    "home": "Accueil",
+    "features": "Fonctionnalités",
+    "pricing": "Tarifs",
+    "about": "À propos",
+    "contact": "Contact",
+    "help": "Aide",
+    "support": "Support",
+    "documentation": "Documentation"
+  },
+  "landing": {
+    "hero": {
+      "title": "Gestion de projet alimentée par l'IA",
+      "subtitle": "Plateforme révolutionnaire qui combine l'échafaudage intelligent de projets avec la collaboration d'équipe consciente du contexte",
+      "cta": "Commencer gratuitement",
+      "learnMore": "En savoir plus"
+    },
+    "features": {
+      "title": "Ensemble de fonctionnalités complet",
+      "subtitle": "Découvrez comment les fonctionnalités avancées de DevSimDienst transforment la façon dont vous gérez les projets, collaborez avec les équipes et obtenez des résultats exceptionnels"
+    }
+  },
+  "features": {
+    "hero": {
+      "title": "Fonctionnalités qui alimentent votre succès",
+      "subtitle": "Découvrez comment les fonctionnalités avancées de DevSimDienst transforment la façon dont vous gérez les projets, collaborez avec les équipes et obtenez des résultats exceptionnels"
+    },
+    "aiScaffolding": {
+      "title": "Échafaudage de projet alimenté par l'IA",
+      "description": "Laissez notre IA analyser vos exigences de projet et générer automatiquement des structures de projet complètes, des phases, des jalons et des répartitions de tâches. Économisez des heures de temps de planification avec des suggestions intelligentes.",
+      "features": [
+        "Génération intelligente de phases et de jalons",
+        "Répartition et estimation automatique des tâches",
+        "Suggestions d'allocation de ressources intelligentes",
+        "Évaluation des risques et plans d'atténuation"
+      ],
+      "demo": {
+        "projectStructure": "Structure de projet générée",
+        "phasesIdentified": "5 phases identifiées",
+        "tasksCreated": "24 tâches créées",
+        "timelineOptimized": "Calendrier optimisé",
+        "phase1": "Phase 1 : Planification et recherche",
+        "phase1Details": "8 tâches • 2 semaines estimées",
+        "phase2": "Phase 2 : Conception et prototypage",
+        "phase2Details": "6 tâches • 3 semaines estimées"
+      }
+    },
+    "teamChat": {
+      "title": "Chat d'équipe conscient du contexte",
+      "description": "Chat d'équipe intégré avec assistance IA exclusivement pour les chefs d'équipe. Obtenez des aperçus intelligents, des résumés de projet et des recommandations stratégiques sans quitter votre flux de travail.",
+      "features": [
+        "Collaboration d'équipe en temps réel",
+        "Assistant IA uniquement pour les chefs d'équipe",
+        "Intégration du contexte de projet",
+        "Gestion intelligente des notifications"
+      ],
+      "demo": {
+        "userName": "John Smith",
+        "userRole": "Chef d'équipe",
+        "userMessage": "Comment se passe le progrès sur le redesign de l'application mobile ?",
+        "aiAssistant": "Assistant IA",
+        "aiResponse": "Basé sur le progrès actuel, le redesign est à 73% terminé. La phase des composants UI s'est terminée tôt, mais les tests utilisateur sont légèrement en retard. Je recommande d'allouer des ressources supplémentaires aux tests pour respecter la date limite."
+      }
+    },
+    "featureGrid": {
+      "title": "Suite complète de gestion de projet",
+      "subtitle": "Tout ce dont vous avez besoin pour gérer les projets de la conception à l'achèvement",
+      "smartTaskManagement": {
+        "title": "Gestion intelligente des tâches",
+        "description": "Priorisation intelligente des tâches, planification automatique et suivi des progrès avec des aperçus alimentés par l'IA."
+      },
+      "roleBasedPermissions": {
+        "title": "Permissions basées sur les rôles",
+        "description": "Contrôles d'accès granulaires avec des rôles de chef d'équipe, de chef de projet et de membre avec des capacités spécifiques."
+      },
+      "advancedAnalytics": {
+        "title": "Analyses avancées",
+        "description": "Tableaux de bord en temps réel, métriques de performance et analyses prédictives pour une meilleure prise de décision."
+      },
+      "timeTracking": {
+        "title": "Suivi du temps",
+        "description": "Suivi automatique du temps avec des rapports détaillés et des aperçus de productivité pour une meilleure gestion des ressources."
+      },
+      "globalCollaboration": {
+        "title": "Collaboration mondiale",
+        "description": "Support multi-fuseaux horaires avec des outils de communication asynchrones et coordination d'équipe mondiale."
+      },
+      "enterpriseSecurity": {
+        "title": "Sécurité d'entreprise",
+        "description": "Conformité SOC 2, chiffrement de bout en bout et fonctionnalités de sécurité avancées pour la tranquillité d'esprit de l'entreprise."
+      }
+    },
+    "cta": {
+      "title": "Découvrez l'avenir de la gestion de projet",
+      "subtitle": "Prêt à voir ces fonctionnalités en action ? Commencez votre essai gratuit et découvrez comment DevSimDienst peut transformer votre flux de travail.",
+      "startTrial": "Commencer l'essai gratuit",
+      "viewPricing": "Voir les plans tarifaires"
+    }
+  },
+  "auth": {
+    "login": {
+      "title": "Bon retour",
+      "subtitle": "Connectez-vous à votre compte pour continuer",
+      "email": "E-mail",
+      "password": "Mot de passe",
+      "rememberMe": "Se souvenir de moi",
+      "forgotPassword": "Mot de passe oublié ?",
+      "signIn": "Se connecter",
+      "noAccount": "Vous n'avez pas de compte ?",
+      "signUp": "S'inscrire"
+    },
+    "register": {
+      "title": "Créer un compte",
+      "subtitle": "Rejoignez DevSimDienst et commencez à gérer les projets plus intelligemment",
+      "name": "Nom complet",
+      "email": "E-mail",
+      "password": "Mot de passe",
+      "confirmPassword": "Confirmer le mot de passe",
+      "agreeToTerms": "J'accepte les termes et conditions",
+      "createAccount": "Créer un compte",
+      "alreadyHaveAccount": "Vous avez déjà un compte ?",
+      "signIn": "Se connecter"
+    }
+  },
+  "dashboard": {
+    "welcome": "Bon retour",
+    "overview": "Aperçu du tableau de bord",
+    "recentProjects": "Projets récents",
+    "quickActions": "Actions rapides",
+    "createProject": "Créer un nouveau projet",
+    "viewAllProjects": "Voir tous les projets",
+    "metrics": {
+      "totalProjects": "Total des projets",
+      "activeProjects": "Projets actifs",
+      "completedProjects": "Projets terminés",
+      "totalTasks": "Total des tâches",
+      "completedTasks": "Tâches terminées",
+      "overdueTasks": "Tâches en retard",
+      "totalTimeLogged": "Temps total enregistré",
+      "teamMembers": "Membres de l'équipe"
+    }
+  },
+  "projects": {
+    "create": {
+      "title": "Créer un nouveau projet",
+      "name": "Nom du projet",
+      "description": "Description du projet",
+      "isTeamProject": "Projet d'équipe",
+      "create": "Créer le projet",
+      "cancel": "Annuler"
+    },
+    "settings": {
+      "title": "Paramètres du projet",
+      "general": "Général",
+      "team": "Équipe",
+      "permissions": "Permissions",
+      "delete": "Supprimer le projet",
+      "deleteConfirm": "Êtes-vous sûr de vouloir supprimer ce projet ? Cette action ne peut pas être annulée."
+    },
+    "phases": {
+      "title": "Phases du projet",
+      "addPhase": "Ajouter une phase",
+      "phaseName": "Nom de la phase",
+      "phaseDescription": "Description de la phase",
+      "startDate": "Date de début",
+      "endDate": "Date de fin"
+    }
+  },
+  "tasks": {
+    "create": {
+      "title": "Créer une nouvelle tâche",
+      "name": "Nom de la tâche",
+      "description": "Description de la tâche",
+      "priority": "Priorité",
+      "assignee": "Assigné à",
+      "dueDate": "Date d'échéance",
+      "phase": "Phase",
+      "create": "Créer la tâche"
+    },
+    "status": {
+      "todo": "À faire",
+      "inProgress": "En cours",
+      "review": "Révision",
+      "done": "Terminé"
+    },
+    "priority": {
+      "low": "Faible",
+      "medium": "Moyenne",
+      "high": "Élevée",
+      "urgent": "Urgente"
+    }
+  },
+  "team": {
+    "members": "Membres de l'équipe",
+    "invite": "Inviter un membre",
+    "role": "Rôle",
+    "roles": {
+      "owner": "Propriétaire",
+      "teamLead": "Chef d'équipe",
+      "projectManager": "Chef de projet",
+      "member": "Membre"
+    },
+    "permissions": "Permissions",
+    "removeMember": "Retirer le membre",
+    "changeRole": "Changer le rôle"
+  },
+  "analytics": {
+    "title": "Analyses de projet",
+    "overview": "Aperçu",
+    "performance": "Performance",
+    "productivity": "Productivité",
+    "timeline": "Chronologie",
+    "team": "Équipe",
+    "metrics": {
+      "completionRate": "Taux de completion",
+      "timeLogged": "Temps enregistré",
+      "productivity": "Productivité",
+      "riskScore": "Score de risque"
+    }
+  },
+  "chat": {
+    "title": "Chat d'équipe",
+    "placeholder": "Tapez votre message...",
+    "send": "Envoyer",
+    "attachments": "Pièces jointes",
+    "mentions": "Mentions",
+    "online": "En ligne",
+    "offline": "Hors ligne"
+  },
+  "timeTracking": {
+    "title": "Suivi du temps",
+    "startTimer": "Démarrer le minuteur",
+    "stopTimer": "Arrêter le minuteur",
+    "pauseTimer": "Pause du minuteur",
+    "resumeTimer": "Reprendre le minuteur",
+    "addEntry": "Ajouter une entrée de temps",
+    "editEntry": "Modifier l'entrée de temps",
+    "description": "Description",
+    "billable": "Facturable",
+    "hourlyRate": "Taux horaire",
+    "duration": "Durée",
+    "summary": "Résumé",
+    "reports": "Rapports"
+  },
+  "ai": {
+    "assistant": "Assistant IA",
+    "scaffolding": "Échafaudage IA",
+    "smartPrioritization": "Priorisation intelligente",
+    "autoScheduling": "Planification automatique",
+    "insights": "Aperçus IA",
+    "generate": "Générer",
+    "analyze": "Analyser",
+    "optimize": "Optimiser"
+  },
+  "notifications": {
+    "title": "Notifications",
+    "all": "Toutes",
+    "unread": "Non lues",
+    "markAsRead": "Marquer comme lu",
+    "markAllAsRead": "Tout marquer comme lu",
+    "clearAll": "Tout effacer"
+  },
+  "errors": {
+    "general": "Quelque chose s'est mal passé. Veuillez réessayer.",
+    "network": "Erreur réseau. Veuillez vérifier votre connexion.",
+    "unauthorized": "Vous n'êtes pas autorisé à effectuer cette action.",
+    "notFound": "La ressource demandée n'a pas été trouvée.",
+    "validation": "Veuillez vérifier votre saisie et réessayer.",
+    "server": "Erreur serveur. Veuillez réessayer plus tard."
+  },
+  "success": {
+    "projectCreated": "Projet créé avec succès",
+    "projectUpdated": "Projet mis à jour avec succès",
+    "projectDeleted": "Projet supprimé avec succès",
+    "taskCreated": "Tâche créée avec succès",
+    "taskUpdated": "Tâche mise à jour avec succès",
+    "taskDeleted": "Tâche supprimée avec succès",
+    "memberInvited": "Membre d'équipe invité avec succès",
+    "memberRemoved": "Membre d'équipe retiré avec succès",
+    "roleUpdated": "Rôle mis à jour avec succès"
+  },
+  "pricing": {
+    "hero": {
+      "title": "Simple, Transparent",
+      "subtitle": "Tarification",
+      "description": "Choisissez le plan parfait pour votre équipe. Commencez gratuitement et évoluez avec votre croissance. Aucun frais caché, aucune surprise."
+    },
+    "billing": {
+      "monthly": "Mensuel",
+      "yearly": "Annuel",
+      "save": "Économisez 20%"
+    },
+    "plans": {
+      "starter": {
+        "name": "Starter",
+        "price": "Gratuit",
+        "description": "Parfait pour les individus et les petites équipes qui commencent",
+        "features": [
+          "Jusqu'à 3 projets",
+          "5 membres d'équipe",
+          "Échafaudage de projet IA de base",
+          "Support standard",
+          "Accès à l'application mobile",
+          "Analyses de base"
+        ],
+        "cta": "Commencer"
+      },
+      "professional": {
+        "name": "Professional",
+        "price": "€29",
+        "description": "Pour les équipes en croissance qui ont besoin de fonctionnalités avancées",
+        "features": [
+          "Projets illimités",
+          "25 membres d'équipe",
+          "Assistance IA avancée",
+          "Support prioritaire",
+          "Analyses avancées",
+          "Chat d'équipe et collaboration",
+          "Workflows personnalisés",
+          "Accès API"
+        ],
+        "cta": "Commencer l'essai gratuit"
+      },
+      "enterprise": {
+        "name": "Enterprise",
+        "price": "Personnalisé",
+        "description": "Pour les grandes organisations avec des exigences complexes",
+        "features": [
+          "Tout ce qui est dans Professional",
+          "Membres d'équipe illimités",
+          "Assistant IA dédié",
+          "Support premium 24/7",
+          "Sécurité et conformité avancées",
+          "Intégrations personnalisées",
+          "Gestionnaire de succès dédié",
+          "Déploiement sur site"
+        ],
+        "cta": "Contacter les ventes"
+      }
+    }
+  },
+  "about": {
+    "hero": {
+      "badge": "Notre Histoire",
+      "title": "Construire l'Avenir",
+      "subtitle": "du Travail",
+      "description": "Nous croyons que les excellents logiciels devraient permettre aux équipes de faire leur meilleur travail. DevSimDienst est né de la frustration de gérer des projets complexes avec des outils obsolètes."
+    },
+    "team": {
+      "member1": {
+        "name": "Membre d'équipe 1",
+        "role": "PDG et Co-fondateur",
+        "bio": "Ancien VP d'Ingénierie chez TechCorp avec 15 ans d'expérience en gestion de projet et IA."
+      },
+      "member2": {
+        "name": "Membre d'équipe 2",
+        "role": "CTO et Co-fondateur",
+        "bio": "Chercheur en IA et ancien ingénieur Google spécialisé dans l'apprentissage automatique et le traitement du langage naturel."
+      },
+      "member3": {
+        "name": "Membre d'équipe 3",
+        "role": "Chef de Produit",
+        "bio": "Stratège produit avec une passion pour créer des expériences utilisateur intuitives et des solutions évolutives."
+      },
+      "member4": {
+        "name": "Membre d'équipe 4",
+        "role": "Chef de Design",
+        "bio": "Leader du design axé sur la création d'interfaces belles et accessibles qui ravissent les utilisateurs."
+      }
+    },
+    "values": {
+      "mission": {
+        "title": "Guidé par la Mission",
+        "description": "Nous nous engageons à révolutionner la gestion de projet grâce à l'automatisation intelligente et au design centré sur l'humain."
+      },
+      "people": {
+        "title": "Les Gens d'Abord",
+        "description": "Chaque décision que nous prenons priorise les besoins et le succès de nos utilisateurs et de leurs équipes."
+      },
+      "innovation": {
+        "title": "Innovation Passionnée",
+        "description": "Nous combinons la technologie IA de pointe avec une empathie profonde pour les défis auxquels les équipes font face chaque jour."
+      },
+      "excellence": {
+        "title": "Excellence Toujours",
+        "description": "Nous établissons des standards élevés pour nous-mêmes et nous nous efforçons continuellement de dépasser les attentes dans tout ce que nous faisons."
+      }
+    }
+  }
+}

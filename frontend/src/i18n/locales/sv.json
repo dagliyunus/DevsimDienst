@@ -1,0 +1,307 @@
+{
+  "common": {
+    "loading": "Laddar...",
+    "error": "Fel",
+    "success": "Framgång",
+    "cancel": "Avbryt",
+    "save": "Spara",
+    "delete": "Radera",
+    "edit": "Redigera",
+    "add": "Lägg till",
+    "close": "Stäng",
+    "back": "Tillbaka",
+    "next": "Nästa",
+    "previous": "Föregående",
+    "submit": "Skicka",
+    "confirm": "Bekräfta",
+    "yes": "Ja",
+    "no": "Nej",
+    "search": "Sök",
+    "filter": "Filtrera",
+    "sort": "Sortera",
+    "refresh": "Uppdatera",
+    "export": "Exportera",
+    "import": "Importera",
+    "download": "Ladda ner",
+    "upload": "Ladda upp",
+    "view": "Visa",
+    "details": "Detaljer",
+    "settings": "Inställningar",
+    "profile": "Profil",
+    "logout": "Logga ut",
+    "login": "Logga in",
+    "register": "Registrera",
+    "dashboard": "Instrumentpanel",
+    "projects": "Projekt",
+    "tasks": "Uppgifter",
+    "team": "Team",
+    "analytics": "Analys",
+    "chat": "Chatt",
+    "timeTracking": "Tidsregistrering",
+    "notifications": "Aviseringar"
+  },
+  "navigation": {
+    "home": "Hem",
+    "features": "Funktioner",
+    "pricing": "Priser",
+    "about": "Om oss",
+    "contact": "Kontakt",
+    "help": "Hjälp",
+    "support": "Support",
+    "documentation": "Dokumentation"
+  },
+  "landing": {
+    "hero": {
+      "title": "AI-driven projektledning",
+      "subtitle": "Revolutionär plattform som kombinerar intelligent projektstruktur med kontextmedveten teamcollaboration",
+      "cta": "Börja gratis",
+      "learnMore": "Läs mer"
+    },
+    "features": {
+      "title": "Omfattande funktionsuppsättning",
+      "subtitle": "Upptäck hur DevSimDiensts avancerade funktioner förändrar sättet du hanterar projekt, samarbetar med team och uppnår exceptionella resultat"
+    }
+  },
+  "features": {
+    "hero": {
+      "title": "Funktioner som driver din framgång",
+      "subtitle": "Upptäck hur DevSimDiensts avancerade funktioner förändrar sättet du hanterar projekt, samarbetar med team och uppnår exceptionella resultat"
+    },
+    "aiScaffolding": {
+      "title": "AI-driven projektstruktur",
+      "description": "Låt vår AI analysera dina projektkrav och automatiskt generera omfattande projektstrukturer, faser, milstolpar och uppgiftsuppdelningar. Spara timmar av planeringstid med intelligenta förslag.",
+      "features": [
+        "Intelligent fas- och milstolpsgenerering",
+        "Automatisk uppgiftsuppdelning och -uppskattning",
+        "Intelligenta resursallokeringsförslag",
+        "Riskbedömning och mildringsplaner"
+      ]
+    },
+    "teamChat": {
+      "title": "Kontextmedveten teamchatt",
+      "description": "Integrerad teamchatt med AI-assistans uteslutande för teamledare. Få intelligenta insikter, projektsammanfattningar och strategiska rekommendationer utan att lämna din arbetsflöde.",
+      "features": [
+        "Realtids teamcollaboration",
+        "AI-assistent endast för teamledare",
+        "Projektkontextintegration",
+        "Intelligent aviseringshantering"
+      ]
+    },
+    "featureGrid": {
+      "title": "Komplett projektledningssuite",
+      "subtitle": "Allt du behöver för att hantera projekt från konception till slutförande",
+      "smartTaskManagement": {
+        "title": "Intelligent uppgiftshantering",
+        "description": "Intelligent uppgiftsprioritering, automatisk schemaläggning och framstegsspårning med AI-drivna insikter."
+      },
+      "roleBasedPermissions": {
+        "title": "Rollbaserade behörigheter",
+        "description": "Granulära åtkomstkontroller med teamledare-, projektledare- och medlemsroller med specifika funktioner."
+      },
+      "advancedAnalytics": {
+        "title": "Avancerad analys",
+        "description": "Realtidsinstrumentpaneler, prestationsmätvärden och prediktiv analys för bättre beslutsfattande."
+      },
+      "timeTracking": {
+        "title": "Tidsregistrering",
+        "description": "Automatisk tidsregistrering med detaljerade rapporter och produktivitetsinsikter för bättre resurshantering."
+      },
+      "globalCollaboration": {
+        "title": "Globalt samarbete",
+        "description": "Multi-tidszon stöd med asynkrona kommunikationsverktyg och global teamkoordinering."
+      },
+      "enterpriseSecurity": {
+        "title": "Enterprise säkerhet",
+        "description": "SOC 2-efterlevnad, end-to-end-kryptering och avancerade säkerhetsfunktioner för enterprise sinnesro."
+      }
+    },
+    "cta": {
+      "title": "Upplev framtiden för projektledning",
+      "subtitle": "Redo att se dessa funktioner i aktion? Starta din gratis provperiod och upptäck hur DevSimDienst kan transformera din arbetsflöde.",
+      "startTrial": "Starta gratis provperiod",
+      "viewPricing": "Visa prisplaner"
+    }
+  },
+  "auth": {
+    "login": {
+      "title": "Välkommen tillbaka",
+      "subtitle": "Logga in på ditt konto för att fortsätta",
+      "email": "E-post",
+      "password": "Lösenord",
+      "rememberMe": "Kom ihåg mig",
+      "forgotPassword": "Glömt lösenord?",
+      "signIn": "Logga in",
+      "noAccount": "Har du inget konto?",
+      "signUp": "Registrera dig"
+    },
+    "register": {
+      "title": "Skapa konto",
+      "subtitle": "Gå med i DevSimDienst och börja hantera projekt smartare",
+      "name": "Fullständigt namn",
+      "email": "E-post",
+      "password": "Lösenord",
+      "confirmPassword": "Bekräfta lösenord",
+      "agreeToTerms": "Jag godkänner villkoren",
+      "createAccount": "Skapa konto",
+      "alreadyHaveAccount": "Har du redan ett konto?",
+      "signIn": "Logga in"
+    }
+  },
+  "dashboard": {
+    "welcome": "Välkommen tillbaka",
+    "overview": "Instrumentpanelsöversikt",
+    "recentProjects": "Senaste projekt",
+    "quickActions": "Snabbåtgärder",
+    "createProject": "Skapa nytt projekt",
+    "viewAllProjects": "Visa alla projekt",
+    "metrics": {
+      "totalProjects": "Totalt projekt",
+      "activeProjects": "Aktiva projekt",
+      "completedProjects": "Slutförda projekt",
+      "totalTasks": "Totalt uppgifter",
+      "completedTasks": "Slutförda uppgifter",
+      "overdueTasks": "Förfallna uppgifter",
+      "totalTimeLogged": "Total registrerad tid",
+      "teamMembers": "Teammedlemmar"
+    }
+  },
+  "projects": {
+    "create": {
+      "title": "Skapa nytt projekt",
+      "name": "Projektnamn",
+      "description": "Projektbeskrivning",
+      "isTeamProject": "Teamprojekt",
+      "create": "Skapa projekt",
+      "cancel": "Avbryt"
+    },
+    "settings": {
+      "title": "Projektinställningar",
+      "general": "Allmänt",
+      "team": "Team",
+      "permissions": "Behörigheter",
+      "delete": "Radera projekt",
+      "deleteConfirm": "Är du säker på att du vill radera detta projekt? Denna åtgärd kan inte ångras."
+    },
+    "phases": {
+      "title": "Projektfaser",
+      "addPhase": "Lägg till fas",
+      "phaseName": "Fasnamn",
+      "phaseDescription": "Fasbeskrivning",
+      "startDate": "Startdatum",
+      "endDate": "Slutdatum"
+    }
+  },
+  "tasks": {
+    "create": {
+      "title": "Skapa ny uppgift",
+      "name": "Uppgiftsnamn",
+      "description": "Uppgiftsbeskrivning",
+      "priority": "Prioritet",
+      "assignee": "Tilldelad till",
+      "dueDate": "Förfallodatum",
+      "phase": "Fas",
+      "create": "Skapa uppgift"
+    },
+    "status": {
+      "todo": "Att göra",
+      "inProgress": "Pågående",
+      "review": "Granskning",
+      "done": "Klar"
+    },
+    "priority": {
+      "low": "Låg",
+      "medium": "Medium",
+      "high": "Hög",
+      "urgent": "Brådskande"
+    }
+  },
+  "team": {
+    "members": "Teammedlemmar",
+    "invite": "Bjud in medlem",
+    "role": "Roll",
+    "roles": {
+      "owner": "Ägare",
+      "teamLead": "Teamledare",
+      "projectManager": "Projektledare",
+      "member": "Medlem"
+    },
+    "permissions": "Behörigheter",
+    "removeMember": "Ta bort medlem",
+    "changeRole": "Ändra roll"
+  },
+  "analytics": {
+    "title": "Projektanalys",
+    "overview": "Översikt",
+    "performance": "Prestation",
+    "productivity": "Produktivitet",
+    "timeline": "Tidslinje",
+    "team": "Team",
+    "metrics": {
+      "completionRate": "Slutförandegrad",
+      "timeLogged": "Registrerad tid",
+      "productivity": "Produktivitet",
+      "riskScore": "Riskpoäng"
+    }
+  },
+  "chat": {
+    "title": "Teamchatt",
+    "placeholder": "Skriv ditt meddelande...",
+    "send": "Skicka",
+    "attachments": "Bilagor",
+    "mentions": "Omnämnanden",
+    "online": "Online",
+    "offline": "Offline"
+  },
+  "timeTracking": {
+    "title": "Tidsregistrering",
+    "startTimer": "Starta timer",
+    "stopTimer": "Stoppa timer",
+    "pauseTimer": "Pausa timer",
+    "resumeTimer": "Återuppta timer",
+    "addEntry": "Lägg till tidsregistrering",
+    "editEntry": "Redigera tidsregistrering",
+    "description": "Beskrivning",
+    "billable": "Fakturerbar",
+    "hourlyRate": "Timpris",
+    "duration": "Varaktighet",
+    "summary": "Sammanfattning",
+    "reports": "Rapporter"
+  },
+  "ai": {
+    "assistant": "AI-assistent",
+    "scaffolding": "AI-struktur",
+    "smartPrioritization": "Intelligent prioritering",
+    "autoScheduling": "Automatisk schemaläggning",
+    "insights": "AI-insikter",
+    "generate": "Generera",
+    "analyze": "Analysera",
+    "optimize": "Optimera"
+  },
+  "notifications": {
+    "title": "Aviseringar",
+    "all": "Alla",
+    "unread": "Olästa",
+    "markAsRead": "Markera som läst",
+    "markAllAsRead": "Markera alla som lästa",
+    "clearAll": "Rensa alla"
+  },
+  "errors": {
+    "general": "Något gick fel. Försök igen.",
+    "network": "Nätverksfel. Kontrollera din anslutning.",
+    "unauthorized": "Du är inte behörig att utföra denna åtgärd.",
+    "notFound": "Den begärda resursen hittades inte.",
+    "validation": "Kontrollera din inmatning och försök igen.",
+    "server": "Serverfel. Försök igen senare."
+  },
+  "success": {
+    "projectCreated": "Projekt skapat framgångsrikt",
+    "projectUpdated": "Projekt uppdaterat framgångsrikt",
+    "projectDeleted": "Projekt raderat framgångsrikt",
+    "taskCreated": "Uppgift skapad framgångsrikt",
+    "taskUpdated": "Uppgift uppdaterad framgångsrikt",
+    "taskDeleted": "Uppgift raderad framgångsrikt",
+    "memberInvited": "Teammedlem inbjuden framgångsrikt",
+    "memberRemoved": "Teammedlem borttagen framgångsrikt",
+    "roleUpdated": "Roll uppdaterad framgångsrikt"
+  }
+}

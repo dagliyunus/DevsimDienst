@@ -1,0 +1,307 @@
+{
+  "common": {
+    "loading": "Carregando...",
+    "error": "Erro",
+    "success": "Sucesso",
+    "cancel": "Cancelar",
+    "save": "Salvar",
+    "delete": "Excluir",
+    "edit": "Editar",
+    "add": "Adicionar",
+    "close": "Fechar",
+    "back": "Voltar",
+    "next": "Próximo",
+    "previous": "Anterior",
+    "submit": "Enviar",
+    "confirm": "Confirmar",
+    "yes": "Sim",
+    "no": "Não",
+    "search": "Pesquisar",
+    "filter": "Filtrar",
+    "sort": "Ordenar",
+    "refresh": "Atualizar",
+    "export": "Exportar",
+    "import": "Importar",
+    "download": "Baixar",
+    "upload": "Enviar",
+    "view": "Visualizar",
+    "details": "Detalhes",
+    "settings": "Configurações",
+    "profile": "Perfil",
+    "logout": "Sair",
+    "login": "Entrar",
+    "register": "Registrar",
+    "dashboard": "Painel",
+    "projects": "Projetos",
+    "tasks": "Tarefas",
+    "team": "Equipe",
+    "analytics": "Análise",
+    "chat": "Chat",
+    "timeTracking": "Controle de tempo",
+    "notifications": "Notificações"
+  },
+  "navigation": {
+    "home": "Início",
+    "features": "Recursos",
+    "pricing": "Preços",
+    "about": "Sobre",
+    "contact": "Contato",
+    "help": "Ajuda",
+    "support": "Suporte",
+    "documentation": "Documentação"
+  },
+  "landing": {
+    "hero": {
+      "title": "Gerenciamento de projetos alimentado por IA",
+      "subtitle": "Plataforma revolucionária que combina estrutura inteligente de projetos com colaboração de equipe consciente do contexto",
+      "cta": "Começar grátis",
+      "learnMore": "Saiba mais"
+    },
+    "features": {
+      "title": "Conjunto completo de recursos",
+      "subtitle": "Descubra como os recursos avançados do DevSimDienst transformam a maneira como você gerencia projetos, colabora com equipes e obtém resultados excepcionais"
+    }
+  },
+  "features": {
+    "hero": {
+      "title": "Recursos que impulsionam seu sucesso",
+      "subtitle": "Descubra como os recursos avançados do DevSimDienst transformam a maneira como você gerencia projetos, colabora com equipes e obtém resultados excepcionais"
+    },
+    "aiScaffolding": {
+      "title": "Estrutura de projetos alimentada por IA",
+      "description": "Deixe nossa IA analisar seus requisitos de projeto e gerar automaticamente estruturas de projeto abrangentes, fases, marcos e divisões de tarefas. Economize horas de tempo de planejamento com sugestões inteligentes.",
+      "features": [
+        "Geração inteligente de fases e marcos",
+        "Divisão e estimativa automática de tarefas",
+        "Sugestões inteligentes de alocação de recursos",
+        "Avaliação de riscos e planos de mitigação"
+      ]
+    },
+    "teamChat": {
+      "title": "Chat de equipe consciente do contexto",
+      "description": "Chat de equipe integrado com assistência de IA exclusivamente para líderes de equipe. Obtenha insights inteligentes, resumos de projetos e recomendações estratégicas sem sair do seu fluxo de trabalho.",
+      "features": [
+        "Colaboração de equipe em tempo real",
+        "Assistente de IA apenas para líderes de equipe",
+        "Integração do contexto do projeto",
+        "Gerenciamento inteligente de notificações"
+      ]
+    },
+    "featureGrid": {
+      "title": "Suite completa de gerenciamento de projetos",
+      "subtitle": "Tudo que você precisa para gerenciar projetos da concepção à conclusão",
+      "smartTaskManagement": {
+        "title": "Gerenciamento inteligente de tarefas",
+        "description": "Priorização inteligente de tarefas, agendamento automático e acompanhamento de progresso com insights alimentados por IA."
+      },
+      "roleBasedPermissions": {
+        "title": "Permissões baseadas em funções",
+        "description": "Controles de acesso granulares com funções de líder de equipe, gerente de projeto e membro com capacidades específicas."
+      },
+      "advancedAnalytics": {
+        "title": "Análise avançada",
+        "description": "Painéis em tempo real, métricas de desempenho e análise preditiva para melhor tomada de decisão."
+      },
+      "timeTracking": {
+        "title": "Controle de tempo",
+        "description": "Controle automático de tempo com relatórios detalhados e insights de produtividade para melhor gerenciamento de recursos."
+      },
+      "globalCollaboration": {
+        "title": "Colaboração global",
+        "description": "Suporte multi-fuso horário com ferramentas de comunicação assíncrona e coordenação global de equipes."
+      },
+      "enterpriseSecurity": {
+        "title": "Segurança empresarial",
+        "description": "Conformidade SOC 2, criptografia de ponta a ponta e recursos avançados de segurança para tranquilidade empresarial."
+      }
+    },
+    "cta": {
+      "title": "Experimente o futuro do gerenciamento de projetos",
+      "subtitle": "Pronto para ver esses recursos em ação? Comece seu período de teste gratuito e descubra como o DevSimDienst pode transformar seu fluxo de trabalho.",
+      "startTrial": "Iniciar teste gratuito",
+      "viewPricing": "Ver planos de preços"
+    }
+  },
+  "auth": {
+    "login": {
+      "title": "Bem-vindo de volta",
+      "subtitle": "Entre na sua conta para continuar",
+      "email": "E-mail",
+      "password": "Senha",
+      "rememberMe": "Lembrar de mim",
+      "forgotPassword": "Esqueceu a senha?",
+      "signIn": "Entrar",
+      "noAccount": "Não tem uma conta?",
+      "signUp": "Registrar"
+    },
+    "register": {
+      "title": "Criar conta",
+      "subtitle": "Junte-se ao DevSimDienst e comece a gerenciar projetos de forma mais inteligente",
+      "name": "Nome completo",
+      "email": "E-mail",
+      "password": "Senha",
+      "confirmPassword": "Confirmar senha",
+      "agreeToTerms": "Concordo com os termos",
+      "createAccount": "Criar conta",
+      "alreadyHaveAccount": "Já tem uma conta?",
+      "signIn": "Entrar"
+    }
+  },
+  "dashboard": {
+    "welcome": "Bem-vindo de volta",
+    "overview": "Visão geral do painel",
+    "recentProjects": "Projetos recentes",
+    "quickActions": "Ações rápidas",
+    "createProject": "Criar novo projeto",
+    "viewAllProjects": "Ver todos os projetos",
+    "metrics": {
+      "totalProjects": "Total de projetos",
+      "activeProjects": "Projetos ativos",
+      "completedProjects": "Projetos concluídos",
+      "totalTasks": "Total de tarefas",
+      "completedTasks": "Tarefas concluídas",
+      "overdueTasks": "Tarefas atrasadas",
+      "totalTimeLogged": "Tempo total registrado",
+      "teamMembers": "Membros da equipe"
+    }
+  },
+  "projects": {
+    "create": {
+      "title": "Criar novo projeto",
+      "name": "Nome do projeto",
+      "description": "Descrição do projeto",
+      "isTeamProject": "Projeto de equipe",
+      "create": "Criar projeto",
+      "cancel": "Cancelar"
+    },
+    "settings": {
+      "title": "Configurações do projeto",
+      "general": "Geral",
+      "team": "Equipe",
+      "permissions": "Permissões",
+      "delete": "Excluir projeto",
+      "deleteConfirm": "Tem certeza de que deseja excluir este projeto? Esta ação não pode ser desfeita."
+    },
+    "phases": {
+      "title": "Fases do projeto",
+      "addPhase": "Adicionar fase",
+      "phaseName": "Nome da fase",
+      "phaseDescription": "Descrição da fase",
+      "startDate": "Data de início",
+      "endDate": "Data de término"
+    }
+  },
+  "tasks": {
+    "create": {
+      "title": "Criar nova tarefa",
+      "name": "Nome da tarefa",
+      "description": "Descrição da tarefa",
+      "priority": "Prioridade",
+      "assignee": "Atribuído a",
+      "dueDate": "Data de vencimento",
+      "phase": "Fase",
+      "create": "Criar tarefa"
+    },
+    "status": {
+      "todo": "A fazer",
+      "inProgress": "Em andamento",
+      "review": "Revisão",
+      "done": "Concluído"
+    },
+    "priority": {
+      "low": "Baixa",
+      "medium": "Média",
+      "high": "Alta",
+      "urgent": "Urgente"
+    }
+  },
+  "team": {
+    "members": "Membros da equipe",
+    "invite": "Convidar membro",
+    "role": "Função",
+    "roles": {
+      "owner": "Proprietário",
+      "teamLead": "Líder da equipe",
+      "projectManager": "Gerente de projeto",
+      "member": "Membro"
+    },
+    "permissions": "Permissões",
+    "removeMember": "Remover membro",
+    "changeRole": "Alterar função"
+  },
+  "analytics": {
+    "title": "Análise do projeto",
+    "overview": "Visão geral",
+    "performance": "Desempenho",
+    "productivity": "Produtividade",
+    "timeline": "Cronograma",
+    "team": "Equipe",
+    "metrics": {
+      "completionRate": "Taxa de conclusão",
+      "timeLogged": "Tempo registrado",
+      "productivity": "Produtividade",
+      "riskScore": "Pontuação de risco"
+    }
+  },
+  "chat": {
+    "title": "Chat da equipe",
+    "placeholder": "Digite sua mensagem...",
+    "send": "Enviar",
+    "attachments": "Anexos",
+    "mentions": "Menções",
+    "online": "Online",
+    "offline": "Offline"
+  },
+  "timeTracking": {
+    "title": "Controle de tempo",
+    "startTimer": "Iniciar cronômetro",
+    "stopTimer": "Parar cronômetro",
+    "pauseTimer": "Pausar cronômetro",
+    "resumeTimer": "Retomar cronômetro",
+    "addEntry": "Adicionar entrada de tempo",
+    "editEntry": "Editar entrada de tempo",
+    "description": "Descrição",
+    "billable": "Faturável",
+    "hourlyRate": "Taxa horária",
+    "duration": "Duração",
+    "summary": "Resumo",
+    "reports": "Relatórios"
+  },
+  "ai": {
+    "assistant": "Assistente de IA",
+    "scaffolding": "Estrutura de IA",
+    "smartPrioritization": "Priorização inteligente",
+    "autoScheduling": "Agendamento automático",
+    "insights": "Insights de IA",
+    "generate": "Gerar",
+    "analyze": "Analisar",
+    "optimize": "Otimizar"
+  },
+  "notifications": {
+    "title": "Notificações",
+    "all": "Todas",
+    "unread": "Não lidas",
+    "markAsRead": "Marcar como lida",
+    "markAllAsRead": "Marcar todas como lidas",
+    "clearAll": "Limpar todas"
+  },
+  "errors": {
+    "general": "Algo deu errado. Tente novamente.",
+    "network": "Erro de rede. Verifique sua conexão.",
+    "unauthorized": "Você não está autorizado a executar esta ação.",
+    "notFound": "O recurso solicitado não foi encontrado.",
+    "validation": "Verifique sua entrada e tente novamente.",
+    "server": "Erro do servidor. Tente novamente mais tarde."
+  },
+  "success": {
+    "projectCreated": "Projeto criado com sucesso",
+    "projectUpdated": "Projeto atualizado com sucesso",
+    "projectDeleted": "Projeto excluído com sucesso",
+    "taskCreated": "Tarefa criada com sucesso",
+    "taskUpdated": "Tarefa atualizada com sucesso",
+    "taskDeleted": "Tarefa excluída com sucesso",
+    "memberInvited": "Membro da equipe convidado com sucesso",
+    "memberRemoved": "Membro da equipe removido com sucesso",
+    "roleUpdated": "Função atualizada com sucesso"
+  }
+}

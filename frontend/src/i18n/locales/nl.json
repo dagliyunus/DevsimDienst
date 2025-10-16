@@ -1,0 +1,307 @@
+{
+  "common": {
+    "loading": "Laden...",
+    "error": "Fout",
+    "success": "Succes",
+    "cancel": "Annuleren",
+    "save": "Opslaan",
+    "delete": "Verwijderen",
+    "edit": "Bewerken",
+    "add": "Toevoegen",
+    "close": "Sluiten",
+    "back": "Terug",
+    "next": "Volgende",
+    "previous": "Vorige",
+    "submit": "Verzenden",
+    "confirm": "Bevestigen",
+    "yes": "Ja",
+    "no": "Nee",
+    "search": "Zoeken",
+    "filter": "Filteren",
+    "sort": "Sorteren",
+    "refresh": "Vernieuwen",
+    "export": "Exporteren",
+    "import": "Importeren",
+    "download": "Downloaden",
+    "upload": "Uploaden",
+    "view": "Bekijken",
+    "details": "Details",
+    "settings": "Instellingen",
+    "profile": "Profiel",
+    "logout": "Uitloggen",
+    "login": "Inloggen",
+    "register": "Registreren",
+    "dashboard": "Dashboard",
+    "projects": "Projecten",
+    "tasks": "Taken",
+    "team": "Team",
+    "analytics": "Analyses",
+    "chat": "Chat",
+    "timeTracking": "Tijdsregistratie",
+    "notifications": "Meldingen"
+  },
+  "navigation": {
+    "home": "Home",
+    "features": "Functies",
+    "pricing": "Prijzen",
+    "about": "Over ons",
+    "contact": "Contact",
+    "help": "Help",
+    "support": "Ondersteuning",
+    "documentation": "Documentatie"
+  },
+  "landing": {
+    "hero": {
+      "title": "AI-aangedreven projectmanagement",
+      "subtitle": "Revolutionair platform dat intelligente projectstructuur combineert met contextbewuste teamcollaboratie",
+      "cta": "Gratis beginnen",
+      "learnMore": "Meer informatie"
+    },
+    "features": {
+      "title": "Uitgebreide functieset",
+      "subtitle": "Ontdek hoe DevSimDiensts geavanceerde functies de manier veranderen waarop je projecten beheert, samenwerkt met teams en uitzonderlijke resultaten behaalt"
+    }
+  },
+  "features": {
+    "hero": {
+      "title": "Functies die je succes aansturen",
+      "subtitle": "Ontdek hoe DevSimDiensts geavanceerde functies de manier veranderen waarop je projecten beheert, samenwerkt met teams en uitzonderlijke resultaten behaalt"
+    },
+    "aiScaffolding": {
+      "title": "AI-aangedreven projectstructuur",
+      "description": "Laat onze AI je projectvereisten analyseren en automatisch uitgebreide projectstructuren, fasen, mijlpalen en taakverdelingen genereren. Bespaar uren plannings tijd met intelligente suggesties.",
+      "features": [
+        "Intelligente fase- en mijlpaalgeneratie",
+        "Automatische taakverdeling en -schatting",
+        "Intelligente resourceallocatie-suggesties",
+        "Risicobeoordeling en mitigatieplannen"
+      ]
+    },
+    "teamChat": {
+      "title": "Contextbewuste teamchat",
+      "description": "Geïntegreerde teamchat met AI-assistentie exclusief voor teamleiders. Krijg intelligente inzichten, projectsamenvattingen en strategische aanbevelingen zonder je workflow te verlaten.",
+      "features": [
+        "Realtime teamcollaboratie",
+        "AI-assistent alleen voor teamleiders",
+        "Projectcontext-integratie",
+        "Intelligente meldingsbeheer"
+      ]
+    },
+    "featureGrid": {
+      "title": "Complete projectmanagement-suite",
+      "subtitle": "Alles wat je nodig hebt om projecten te beheren van conceptie tot voltooiing",
+      "smartTaskManagement": {
+        "title": "Intelligent taakmanagement",
+        "description": "Intelligente taakprioritering, automatische planning en voortgangsbewaking met AI-aangedreven inzichten."
+      },
+      "roleBasedPermissions": {
+        "title": "Rolgebaseerde machtigingen",
+        "description": "Granulaire toegangscontroles met teamleider-, projectmanager- en lidrollen met specifieke mogelijkheden."
+      },
+      "advancedAnalytics": {
+        "title": "Geavanceerde analyses",
+        "description": "Realtime dashboards, prestatiemetrieken en voorspellende analyses voor betere besluitvorming."
+      },
+      "timeTracking": {
+        "title": "Tijdsregistratie",
+        "description": "Automatische tijdsregistratie met gedetailleerde rapporten en productiviteitsinzichten voor beter resourcemanagement."
+      },
+      "globalCollaboration": {
+        "title": "Wereldwijde samenwerking",
+        "description": "Multi-tijdszone ondersteuning met asynchrone communicatietools en wereldwijde teamcoördinatie."
+      },
+      "enterpriseSecurity": {
+        "title": "Enterprise beveiliging",
+        "description": "SOC 2-compliance, end-to-end encryptie en geavanceerde beveiligingsfuncties voor enterprise gemoedsrust."
+      }
+    },
+    "cta": {
+      "title": "Ervaar de toekomst van projectmanagement",
+      "subtitle": "Klaar om deze functies in actie te zien? Start je gratis proefperiode en ontdek hoe DevSimDienst je workflow kan transformeren.",
+      "startTrial": "Start gratis proefperiode",
+      "viewPricing": "Bekijk prijsplannen"
+    }
+  },
+  "auth": {
+    "login": {
+      "title": "Welkom terug",
+      "subtitle": "Log in op je account om door te gaan",
+      "email": "E-mail",
+      "password": "Wachtwoord",
+      "rememberMe": "Onthoud mij",
+      "forgotPassword": "Wachtwoord vergeten?",
+      "signIn": "Inloggen",
+      "noAccount": "Heb je nog geen account?",
+      "signUp": "Registreren"
+    },
+    "register": {
+      "title": "Account aanmaken",
+      "subtitle": "Word lid van DevSimDienst en begin slimmer projecten te beheren",
+      "name": "Volledige naam",
+      "email": "E-mail",
+      "password": "Wachtwoord",
+      "confirmPassword": "Wachtwoord bevestigen",
+      "agreeToTerms": "Ik ga akkoord met de voorwaarden",
+      "createAccount": "Account aanmaken",
+      "alreadyHaveAccount": "Heb je al een account?",
+      "signIn": "Inloggen"
+    }
+  },
+  "dashboard": {
+    "welcome": "Welkom terug",
+    "overview": "Dashboard overzicht",
+    "recentProjects": "Recente projecten",
+    "quickActions": "Snelle acties",
+    "createProject": "Nieuw project aanmaken",
+    "viewAllProjects": "Alle projecten bekijken",
+    "metrics": {
+      "totalProjects": "Totaal projecten",
+      "activeProjects": "Actieve projecten",
+      "completedProjects": "Voltooide projecten",
+      "totalTasks": "Totaal taken",
+      "completedTasks": "Voltooide taken",
+      "overdueTasks": "Achterstallige taken",
+      "totalTimeLogged": "Totaal geregistreerde tijd",
+      "teamMembers": "Teamleden"
+    }
+  },
+  "projects": {
+    "create": {
+      "title": "Nieuw project aanmaken",
+      "name": "Projectnaam",
+      "description": "Projectbeschrijving",
+      "isTeamProject": "Teamproject",
+      "create": "Project aanmaken",
+      "cancel": "Annuleren"
+    },
+    "settings": {
+      "title": "Projectinstellingen",
+      "general": "Algemeen",
+      "team": "Team",
+      "permissions": "Machtigingen",
+      "delete": "Project verwijderen",
+      "deleteConfirm": "Weet je zeker dat je dit project wilt verwijderen? Deze actie kan niet ongedaan worden gemaakt."
+    },
+    "phases": {
+      "title": "Projectfasen",
+      "addPhase": "Fase toevoegen",
+      "phaseName": "Fasenaam",
+      "phaseDescription": "Fasebeschrijving",
+      "startDate": "Startdatum",
+      "endDate": "Einddatum"
+    }
+  },
+  "tasks": {
+    "create": {
+      "title": "Nieuwe taak aanmaken",
+      "name": "Taaknaam",
+      "description": "Taakbeschrijving",
+      "priority": "Prioriteit",
+      "assignee": "Toegewezen aan",
+      "dueDate": "Deadline",
+      "phase": "Fase",
+      "create": "Taak aanmaken"
+    },
+    "status": {
+      "todo": "Te doen",
+      "inProgress": "In uitvoering",
+      "review": "Beoordeling",
+      "done": "Voltooid"
+    },
+    "priority": {
+      "low": "Laag",
+      "medium": "Gemiddeld",
+      "high": "Hoog",
+      "urgent": "Urgent"
+    }
+  },
+  "team": {
+    "members": "Teamleden",
+    "invite": "Lid uitnodigen",
+    "role": "Rol",
+    "roles": {
+      "owner": "Eigenaar",
+      "teamLead": "Teamleider",
+      "projectManager": "Projectmanager",
+      "member": "Lid"
+    },
+    "permissions": "Machtigingen",
+    "removeMember": "Lid verwijderen",
+    "changeRole": "Rol wijzigen"
+  },
+  "analytics": {
+    "title": "Projectanalyses",
+    "overview": "Overzicht",
+    "performance": "Prestaties",
+    "productivity": "Productiviteit",
+    "timeline": "Tijdlijn",
+    "team": "Team",
+    "metrics": {
+      "completionRate": "Voltooiingspercentage",
+      "timeLogged": "Geregistreerde tijd",
+      "productivity": "Productiviteit",
+      "riskScore": "Risicoscore"
+    }
+  },
+  "chat": {
+    "title": "Teamchat",
+    "placeholder": "Typ je bericht...",
+    "send": "Verzenden",
+    "attachments": "Bijlagen",
+    "mentions": "Vermeldingen",
+    "online": "Online",
+    "offline": "Offline"
+  },
+  "timeTracking": {
+    "title": "Tijdsregistratie",
+    "startTimer": "Timer starten",
+    "stopTimer": "Timer stoppen",
+    "pauseTimer": "Timer pauzeren",
+    "resumeTimer": "Timer hervatten",
+    "addEntry": "Tijdsregistratie toevoegen",
+    "editEntry": "Tijdsregistratie bewerken",
+    "description": "Beschrijving",
+    "billable": "Facturabel",
+    "hourlyRate": "Uurtarief",
+    "duration": "Duur",
+    "summary": "Samenvatting",
+    "reports": "Rapporten"
+  },
+  "ai": {
+    "assistant": "AI-assistent",
+    "scaffolding": "AI-structuur",
+    "smartPrioritization": "Intelligente prioritering",
+    "autoScheduling": "Automatische planning",
+    "insights": "AI-inzichten",
+    "generate": "Genereren",
+    "analyze": "Analyseren",
+    "optimize": "Optimaliseren"
+  },
+  "notifications": {
+    "title": "Meldingen",
+    "all": "Alle",
+    "unread": "Ongelezen",
+    "markAsRead": "Als gelezen markeren",
+    "markAllAsRead": "Alles als gelezen markeren",
+    "clearAll": "Alles wissen"
+  },
+  "errors": {
+    "general": "Er is iets misgegaan. Probeer het opnieuw.",
+    "network": "Netwerkfout. Controleer je verbinding.",
+    "unauthorized": "Je bent niet geautoriseerd om deze actie uit te voeren.",
+    "notFound": "De gevraagde resource is niet gevonden.",
+    "validation": "Controleer je invoer en probeer het opnieuw.",
+    "server": "Serverfout. Probeer het later opnieuw."
+  },
+  "success": {
+    "projectCreated": "Project succesvol aangemaakt",
+    "projectUpdated": "Project succesvol bijgewerkt",
+    "projectDeleted": "Project succesvol verwijderd",
+    "taskCreated": "Taak succesvol aangemaakt",
+    "taskUpdated": "Taak succesvol bijgewerkt",
+    "taskDeleted": "Taak succesvol verwijderd",
+    "memberInvited": "Teamlid succesvol uitgenodigd",
+    "memberRemoved": "Teamlid succesvol verwijderd",
+    "roleUpdated": "Rol succesvol bijgewerkt"
+  }
+}

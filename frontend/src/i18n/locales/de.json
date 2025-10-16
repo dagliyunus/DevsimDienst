@@ -1,0 +1,484 @@
+{
+  "common": {
+    "loading": "Laden...",
+    "error": "Fehler",
+    "success": "Erfolg",
+    "cancel": "Abbrechen",
+    "save": "Speichern",
+    "delete": "Löschen",
+    "edit": "Bearbeiten",
+    "add": "Hinzufügen",
+    "close": "Schließen",
+    "back": "Zurück",
+    "next": "Weiter",
+    "previous": "Zurück",
+    "submit": "Absenden",
+    "confirm": "Bestätigen",
+    "yes": "Ja",
+    "no": "Nein",
+    "search": "Suchen",
+    "filter": "Filter",
+    "sort": "Sortieren",
+    "refresh": "Aktualisieren",
+    "export": "Exportieren",
+    "import": "Importieren",
+    "download": "Herunterladen",
+    "upload": "Hochladen",
+    "view": "Anzeigen",
+    "details": "Details",
+    "settings": "Einstellungen",
+    "profile": "Profil",
+    "logout": "Abmelden",
+    "login": "Anmelden",
+    "register": "Registrieren",
+    "dashboard": "Dashboard",
+    "projects": "Projekte",
+    "tasks": "Aufgaben",
+    "team": "Team",
+    "analytics": "Analysen",
+    "chat": "Chat",
+    "timeTracking": "Zeiterfassung",
+    "notifications": "Benachrichtigungen"
+  },
+  "navigation": {
+    "home": "Startseite",
+    "features": "Funktionen",
+    "pricing": "Preise",
+    "about": "Über uns",
+    "contact": "Kontakt",
+    "help": "Hilfe",
+    "support": "Support",
+    "documentation": "Dokumentation"
+  },
+      "landing": {
+      "hero": {
+        "badge": "KI-gestütztes Projektmanagement",
+        "title": "Projektmanagement",
+        "subtitle": "Neu definiert",
+        "description": "DevSimDienst kombiniert die Kraft der KI mit intuitivem Projektmanagement. Von intelligenter Projektstrukturierung bis hin zu kontextbewusster Teamunterstützung.",
+        "cta": "Jetzt starten",
+        "learnMore": "Funktionen erkunden"
+      },
+      "features": {
+        "title": "Alles, was Sie zum Erfolg brauchen",
+        "subtitle": "Leistungsstarke Funktionen, die Ihren Arbeitsablauf optimieren und die Produktivität steigern"
+      },
+      "featureCards": {
+        "aiScaffolding": {
+          "title": "KI-Projektstrukturierung",
+          "description": "Intelligente Projekteinrichtung mit KI-generierten Phasen, Aufgaben und Zeitplänen basierend auf Ihren Anforderungen."
+        },
+        "teamManagement": {
+          "title": "Intelligentes Teammanagement",
+          "description": "Rollenbasierte Berechtigungen mit kontextbewusster KI-Unterstützung für Teamleiter und Projektmanager."
+        },
+        "analytics": {
+          "title": "Echtzeit-Analysen",
+          "description": "Umfassende Einblicke in Projektfortschritt, Teamleistung und Ressourcenzuteilung."
+        },
+        "speed": {
+          "title": "Blitzschnell",
+          "description": "Optimiert für Geschwindigkeit mit sofortigen Updates und Echtzeit-Kollaborationsfunktionen."
+        },
+        "security": {
+          "title": "Unternehmenssicherheit",
+          "description": "Bankenqualitätssicherheit mit Ende-zu-Ende-Verschlüsselung und Compliance-Standards."
+        },
+        "deployment": {
+          "title": "Schnelle Bereitstellung",
+          "description": "Starten Sie in Minuten mit unserem optimierten Onboarding und Projektvorlagen."
+        }
+      },
+      "stats": {
+        "projectsCreated": "Erstellte Projekte",
+        "teamsUsing": "Teams nutzen DevSimDienst",
+        "uptimeGuarantee": "Uptime-Garantie"
+      },
+      "cta": {
+        "title": "Bereit, Ihr Projektmanagement zu transformieren?",
+        "description": "Schließen Sie sich Tausenden von Teams an, die bereits DevSimDienst nutzen, um bessere Produkte schneller zu entwickeln."
+      }
+    },
+  "features": {
+    "hero": {
+      "title": "Funktionen, die Ihren Erfolg antreiben",
+      "subtitle": "Entdecken Sie, wie DevSimDiensts fortschrittliche Funktionen die Art und Weise verändern, wie Sie Projekte verwalten, mit Teams zusammenarbeiten und außergewöhnliche Ergebnisse erzielen"
+    },
+    "aiScaffolding": {
+      "title": "KI-gestützte Projektstrukturierung",
+      "description": "Lassen Sie unsere KI Ihre Projektanforderungen analysieren und automatisch umfassende Projektstrukturen, Phasen, Meilensteine und Aufgabenaufteilungen generieren. Sparen Sie Stunden an Planungszeit mit intelligenten Vorschlägen.",
+      "features": [
+        "Intelligente Phasen- und Meilensteingenerierung",
+        "Automatische Aufgabenaufteilung und -schätzung",
+        "Intelligente Ressourcenzuteilungsvorschläge",
+        "Risikobewertung und -minderungspläne"
+      ],
+      "demo": {
+        "projectStructure": "Projektstruktur generiert",
+        "phasesIdentified": "5 Phasen identifiziert",
+        "tasksCreated": "24 Aufgaben erstellt",
+        "timelineOptimized": "Zeitplan optimiert",
+        "phase1": "Phase 1: Planung & Forschung",
+        "phase1Details": "8 Aufgaben • 2 Wochen geschätzt",
+        "phase2": "Phase 2: Design & Prototyping",
+        "phase2Details": "6 Aufgaben • 3 Wochen geschätzt"
+      }
+    },
+    "teamChat": {
+      "title": "Kontextbewusster Team-Chat",
+      "description": "Integrierter Team-Chat mit KI-Unterstützung ausschließlich für Teamleiter. Erhalten Sie intelligente Einblicke, Projektzusammenfassungen und strategische Empfehlungen, ohne Ihren Arbeitsablauf zu verlassen.",
+      "features": [
+        "Echtzeit-Teamzusammenarbeit",
+        "KI-Assistent nur für Teamleiter",
+        "Projektkontext-Integration",
+        "Intelligente Benachrichtigungsverwaltung"
+      ],
+      "demo": {
+        "userName": "John Smith",
+        "userRole": "Teamleiter",
+        "userMessage": "Wie ist der Fortschritt beim Mobile-App-Redesign?",
+        "aiAssistant": "KI-Assistent",
+        "aiResponse": "Basierend auf dem aktuellen Fortschritt ist das Redesign zu 73% abgeschlossen. Die UI-Komponenten-Phase wurde frühzeitig abgeschlossen, aber die Benutzertests sind leicht hinter dem Zeitplan. Ich empfehle, zusätzliche Ressourcen für Tests zuzuteilen, um den Termin einzuhalten."
+      }
+    },
+    "featureGrid": {
+      "title": "Vollständige Projektmanagement-Suite",
+      "subtitle": "Alles, was Sie brauchen, um Projekte von der Konzeption bis zur Fertigstellung zu verwalten",
+      "smartTaskManagement": {
+        "title": "Intelligentes Aufgabenmanagement",
+        "description": "Intelligente Aufgabenpriorisierung, automatische Terminplanung und Fortschrittsverfolgung mit KI-gestützten Einblicken."
+      },
+      "roleBasedPermissions": {
+        "title": "Rollenbasierte Berechtigungen",
+        "description": "Granulare Zugriffskontrollen mit Teamleiter-, Projektmanager- und Mitgliedsrollen mit spezifischen Fähigkeiten."
+      },
+      "advancedAnalytics": {
+        "title": "Erweiterte Analysen",
+        "description": "Echtzeit-Dashboards, Leistungsmetriken und prädiktive Analysen für bessere Entscheidungsfindung."
+      },
+      "timeTracking": {
+        "title": "Zeiterfassung",
+        "description": "Automatische Zeiterfassung mit detaillierten Berichten und Produktivitätseinblicken für besseres Ressourcenmanagement."
+      },
+      "globalCollaboration": {
+        "title": "Globale Zusammenarbeit",
+        "description": "Multi-Zeitzonen-Unterstützung mit asynchronen Kommunikationstools und globaler Teamkoordination."
+      },
+      "enterpriseSecurity": {
+        "title": "Unternehmenssicherheit",
+        "description": "SOC 2-Konformität, Ende-zu-Ende-Verschlüsselung und erweiterte Sicherheitsfunktionen für unternehmerische Ruhe."
+      }
+    },
+    "cta": {
+      "title": "Erleben Sie die Zukunft des Projektmanagements",
+      "subtitle": "Bereit, diese Funktionen in Aktion zu sehen? Starten Sie Ihre kostenlose Testversion und entdecken Sie, wie DevSimDienst Ihren Arbeitsablauf transformieren kann.",
+      "startTrial": "Kostenlose Testversion starten",
+      "viewPricing": "Preispläne anzeigen"
+    }
+  },
+  "auth": {
+    "login": {
+      "title": "Willkommen zurück",
+      "subtitle": "Melden Sie sich in Ihrem Konto an, um fortzufahren",
+      "email": "E-Mail",
+      "password": "Passwort",
+      "rememberMe": "Angemeldet bleiben",
+      "forgotPassword": "Passwort vergessen?",
+      "signIn": "Anmelden",
+      "noAccount": "Haben Sie noch kein Konto?",
+      "signUp": "Registrieren",
+      "enterCredentials": "Geben Sie Ihre Anmeldedaten ein, um auf Ihr Dashboard zuzugreifen",
+      "emailPlaceholder": "Geben Sie Ihre E-Mail ein",
+      "passwordPlaceholder": "Geben Sie Ihr Passwort ein",
+      "signingIn": "Anmeldung läuft..."
+    },
+    "register": {
+      "title": "DevSimDienst beitreten",
+      "subtitle": "Erstellen Sie Ihr Konto, um mit dem Bau erstaunlicher Projekte zu beginnen",
+      "name": "Vollständiger Name",
+      "email": "E-Mail",
+      "password": "Passwort",
+      "confirmPassword": "Passwort bestätigen",
+      "agreeToTerms": "Ich stimme den Nutzungsbedingungen zu",
+      "createAccount": "Konto erstellen",
+      "alreadyHaveAccount": "Haben Sie bereits ein Konto?",
+      "signIn": "Anmelden",
+      "enterInfo": "Geben Sie Ihre Informationen ein, um zu beginnen",
+      "namePlaceholder": "Geben Sie Ihren vollständigen Namen ein",
+      "emailPlaceholder": "Geben Sie Ihre E-Mail ein",
+      "passwordPlaceholder": "Passwort erstellen",
+      "confirmPasswordPlaceholder": "Passwort bestätigen",
+      "creatingAccount": "Konto wird erstellt...",
+      "passwordMismatch": "Passwort-Ungleichheit",
+      "passwordMismatchDescription": "Passwörter stimmen nicht überein. Bitte versuchen Sie es erneut.",
+      "termsAgreement": "Durch die Erstellung eines Kontos stimmen Sie unseren",
+      "termsOfService": "Nutzungsbedingungen",
+      "privacyPolicy": "Datenschutzrichtlinie"
+    }
+  },
+  "dashboard": {
+    "welcome": "Willkommen zurück",
+    "overview": "Dashboard-Übersicht",
+    "recentProjects": "Aktuelle Projekte",
+    "quickActions": "Schnellaktionen",
+    "createProject": "Neues Projekt erstellen",
+    "viewAllProjects": "Alle Projekte anzeigen",
+    "metrics": {
+      "totalProjects": "Gesamtprojekte",
+      "activeProjects": "Aktive Projekte",
+      "completedProjects": "Abgeschlossene Projekte",
+      "totalTasks": "Gesamtaufgaben",
+      "completedTasks": "Abgeschlossene Aufgaben",
+      "overdueTasks": "Überfällige Aufgaben",
+      "totalTimeLogged": "Gesamte erfasste Zeit",
+      "teamMembers": "Teammitglieder"
+    }
+  },
+  "projects": {
+    "create": {
+      "title": "Neues Projekt erstellen",
+      "name": "Projektname",
+      "description": "Projektbeschreibung",
+      "isTeamProject": "Teamprojekt",
+      "create": "Projekt erstellen",
+      "cancel": "Abbrechen"
+    },
+    "settings": {
+      "title": "Projekteinstellungen",
+      "general": "Allgemein",
+      "team": "Team",
+      "permissions": "Berechtigungen",
+      "delete": "Projekt löschen",
+      "deleteConfirm": "Sind Sie sicher, dass Sie dieses Projekt löschen möchten? Diese Aktion kann nicht rückgängig gemacht werden."
+    },
+    "phases": {
+      "title": "Projektphasen",
+      "addPhase": "Phase hinzufügen",
+      "phaseName": "Phasenname",
+      "phaseDescription": "Phasenbeschreibung",
+      "startDate": "Startdatum",
+      "endDate": "Enddatum"
+    }
+  },
+  "tasks": {
+    "create": {
+      "title": "Neue Aufgabe erstellen",
+      "name": "Aufgabenname",
+      "description": "Aufgabenbeschreibung",
+      "priority": "Priorität",
+      "assignee": "Zugewiesen an",
+      "dueDate": "Fälligkeitsdatum",
+      "phase": "Phase",
+      "create": "Aufgabe erstellen"
+    },
+    "status": {
+      "todo": "Zu erledigen",
+      "inProgress": "In Bearbeitung",
+      "review": "Überprüfung",
+      "done": "Erledigt"
+    },
+    "priority": {
+      "low": "Niedrig",
+      "medium": "Mittel",
+      "high": "Hoch",
+      "urgent": "Dringend"
+    }
+  },
+  "team": {
+    "members": "Teammitglieder",
+    "invite": "Mitglied einladen",
+    "role": "Rolle",
+    "roles": {
+      "owner": "Eigentümer",
+      "teamLead": "Teamleiter",
+      "projectManager": "Projektmanager",
+      "member": "Mitglied"
+    },
+    "permissions": "Berechtigungen",
+    "removeMember": "Mitglied entfernen",
+    "changeRole": "Rolle ändern"
+  },
+  "analytics": {
+    "title": "Projektanalysen",
+    "overview": "Übersicht",
+    "performance": "Leistung",
+    "productivity": "Produktivität",
+    "timeline": "Zeitplan",
+    "team": "Team",
+    "metrics": {
+      "completionRate": "Abschlussrate",
+      "timeLogged": "Erfasste Zeit",
+      "productivity": "Produktivität",
+      "riskScore": "Risikobewertung"
+    }
+  },
+  "chat": {
+    "title": "Team-Chat",
+    "placeholder": "Geben Sie Ihre Nachricht ein...",
+    "send": "Senden",
+    "attachments": "Anhänge",
+    "mentions": "Erwähnungen",
+    "online": "Online",
+    "offline": "Offline"
+  },
+  "timeTracking": {
+    "title": "Zeiterfassung",
+    "startTimer": "Timer starten",
+    "stopTimer": "Timer stoppen",
+    "pauseTimer": "Timer pausieren",
+    "resumeTimer": "Timer fortsetzen",
+    "addEntry": "Zeiteintrag hinzufügen",
+    "editEntry": "Zeiteintrag bearbeiten",
+    "description": "Beschreibung",
+    "billable": "Abrechenbar",
+    "hourlyRate": "Stundensatz",
+    "duration": "Dauer",
+    "summary": "Zusammenfassung",
+    "reports": "Berichte"
+  },
+  "ai": {
+    "assistant": "KI-Assistent",
+    "scaffolding": "KI-Strukturierung",
+    "smartPrioritization": "Intelligente Priorisierung",
+    "autoScheduling": "Automatische Terminplanung",
+    "insights": "KI-Einblicke",
+    "generate": "Generieren",
+    "analyze": "Analysieren",
+    "optimize": "Optimieren"
+  },
+  "notifications": {
+    "title": "Benachrichtigungen",
+    "all": "Alle",
+    "unread": "Ungelesen",
+    "markAsRead": "Als gelesen markieren",
+    "markAllAsRead": "Alle als gelesen markieren",
+    "clearAll": "Alle löschen"
+  },
+  "errors": {
+    "general": "Etwas ist schiefgelaufen. Bitte versuchen Sie es erneut.",
+    "network": "Netzwerkfehler. Bitte überprüfen Sie Ihre Verbindung.",
+    "unauthorized": "Sie sind nicht berechtigt, diese Aktion auszuführen.",
+    "notFound": "Die angeforderte Ressource wurde nicht gefunden.",
+    "validation": "Bitte überprüfen Sie Ihre Eingabe und versuchen Sie es erneut.",
+    "server": "Serverfehler. Bitte versuchen Sie es später erneut."
+  },
+  "success": {
+    "projectCreated": "Projekt erfolgreich erstellt",
+    "projectUpdated": "Projekt erfolgreich aktualisiert",
+    "projectDeleted": "Projekt erfolgreich gelöscht",
+    "taskCreated": "Aufgabe erfolgreich erstellt",
+    "taskUpdated": "Aufgabe erfolgreich aktualisiert",
+    "taskDeleted": "Aufgabe erfolgreich gelöscht",
+    "memberInvited": "Teammitglied erfolgreich eingeladen",
+    "memberRemoved": "Teammitglied erfolgreich entfernt",
+    "roleUpdated": "Rolle erfolgreich aktualisiert"
+  },
+  "pricing": {
+    "hero": {
+      "title": "Einfach, Transparent",
+      "subtitle": "Preise",
+      "description": "Wählen Sie den perfekten Plan für Ihr Team. Starten Sie kostenlos und skalieren Sie mit dem Wachstum. Keine versteckten Gebühren, keine Überraschungen."
+    },
+    "billing": {
+      "monthly": "Monatlich",
+      "yearly": "Jährlich",
+      "save": "20% sparen"
+    },
+    "plans": {
+      "starter": {
+        "name": "Starter",
+        "price": "Kostenlos",
+        "description": "Perfekt für Einzelpersonen und kleine Teams, die gerade erst anfangen",
+        "features": [
+          "Bis zu 3 Projekte",
+          "5 Teammitglieder",
+          "Grundlegende KI-Projektstrukturierung",
+          "Standard-Support",
+          "Mobile App-Zugang",
+          "Grundlegende Analysen"
+        ],
+        "cta": "Jetzt starten"
+      },
+      "professional": {
+        "name": "Professional",
+        "price": "€29",
+        "description": "Für wachsende Teams, die erweiterte Funktionen benötigen",
+        "features": [
+          "Unbegrenzte Projekte",
+          "25 Teammitglieder",
+          "Erweiterte KI-Unterstützung",
+          "Prioritäts-Support",
+          "Erweiterte Analysen",
+          "Team-Chat & Zusammenarbeit",
+          "Benutzerdefinierte Workflows",
+          "API-Zugang"
+        ],
+        "cta": "Kostenlose Testversion starten"
+      },
+      "enterprise": {
+        "name": "Enterprise",
+        "price": "Individuell",
+        "description": "Für große Organisationen mit komplexen Anforderungen",
+        "features": [
+          "Alles aus Professional",
+          "Unbegrenzte Teammitglieder",
+          "Dedizierter KI-Assistent",
+          "24/7 Premium-Support",
+          "Erweiterte Sicherheit & Compliance",
+          "Benutzerdefinierte Integrationen",
+          "Dedizierter Erfolgsmanager",
+          "On-Premise-Bereitstellung"
+        ],
+        "cta": "Vertrieb kontaktieren"
+      }
+    }
+  },
+  "about": {
+    "hero": {
+      "badge": "Unsere Geschichte",
+      "title": "Die Zukunft der Arbeit",
+      "subtitle": "bauen",
+      "description": "Wir glauben, dass großartige Software Teams dazu befähigen sollte, ihre beste Arbeit zu leisten. DevSimDienst entstand aus der Frustration, komplexe Projekte mit veralteten Tools zu verwalten."
+    },
+    "team": {
+      "member1": {
+        "name": "Teammitglied 1",
+        "role": "CEO & Mitgründer",
+        "bio": "Ehemaliger VP of Engineering bei TechCorp mit 15 Jahren Erfahrung im Projektmanagement und KI."
+      },
+      "member2": {
+        "name": "Teammitglied 2",
+        "role": "CTO & Mitgründer",
+        "bio": "KI-Forscher und ehemaliger Google-Ingenieur, spezialisiert auf maschinelles Lernen und natürliche Sprachverarbeitung."
+      },
+      "member3": {
+        "name": "Teammitglied 3",
+        "role": "Head of Product",
+        "bio": "Produktstratege mit einer Leidenschaft für die Erstellung intuitiver Benutzererfahrungen und skalierbarer Lösungen."
+      },
+      "member4": {
+        "name": "Teammitglied 4",
+        "role": "Head of Design",
+        "bio": "Design-Leiter, der sich auf die Erstellung schöner, zugänglicher Schnittstellen konzentriert, die Benutzer begeistern."
+      }
+    },
+    "values": {
+      "mission": {
+        "title": "Mission-getrieben",
+        "description": "Wir sind verpflichtet, das Projektmanagement durch intelligente Automatisierung und menschenzentriertes Design zu revolutionieren."
+      },
+      "people": {
+        "title": "Menschen zuerst",
+        "description": "Jede Entscheidung, die wir treffen, priorisiert die Bedürfnisse und den Erfolg unserer Benutzer und ihrer Teams."
+      },
+      "innovation": {
+        "title": "Leidenschaftliche Innovation",
+        "description": "Wir kombinieren modernste KI-Technologie mit tiefem Einfühlungsvermögen für die Herausforderungen, denen Teams jeden Tag gegenüberstehen."
+      },
+      "excellence": {
+        "title": "Immer Exzellenz",
+        "description": "Wir setzen hohe Standards für uns selbst und streben kontinuierlich danach, Erwartungen in allem zu übertreffen, was wir tun."
+      }
+    }
+  }
+}

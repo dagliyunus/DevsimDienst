@@ -1,0 +1,307 @@
+{
+  "common": {
+    "loading": "Indlæser...",
+    "error": "Fejl",
+    "success": "Succes",
+    "cancel": "Annuller",
+    "save": "Gem",
+    "delete": "Slet",
+    "edit": "Rediger",
+    "add": "Tilføj",
+    "close": "Luk",
+    "back": "Tilbage",
+    "next": "Næste",
+    "previous": "Forrige",
+    "submit": "Send",
+    "confirm": "Bekræft",
+    "yes": "Ja",
+    "no": "Nej",
+    "search": "Søg",
+    "filter": "Filtrer",
+    "sort": "Sortér",
+    "refresh": "Opdater",
+    "export": "Eksporter",
+    "import": "Importer",
+    "download": "Download",
+    "upload": "Upload",
+    "view": "Vis",
+    "details": "Detaljer",
+    "settings": "Indstillinger",
+    "profile": "Profil",
+    "logout": "Log ud",
+    "login": "Log ind",
+    "register": "Registrer",
+    "dashboard": "Dashboard",
+    "projects": "Projekter",
+    "tasks": "Opgaver",
+    "team": "Team",
+    "analytics": "Analyse",
+    "chat": "Chat",
+    "timeTracking": "Tidsregistrering",
+    "notifications": "Meddelelser"
+  },
+  "navigation": {
+    "home": "Hjem",
+    "features": "Funktioner",
+    "pricing": "Priser",
+    "about": "Om os",
+    "contact": "Kontakt",
+    "help": "Hjælp",
+    "support": "Support",
+    "documentation": "Dokumentation"
+  },
+  "landing": {
+    "hero": {
+      "title": "AI-drevet projektledelse",
+      "subtitle": "Revolutionerende platform der kombinerer intelligent projektstruktur med kontekstbevidst teamcollaboration",
+      "cta": "Start gratis",
+      "learnMore": "Lær mere"
+    },
+    "features": {
+      "title": "Omfattende funktionssæt",
+      "subtitle": "Opdag hvordan DevSimDiensts avancerede funktioner ændrer måden du håndterer projekter, samarbejder med teams og opnår exceptionelle resultater"
+    }
+  },
+  "features": {
+    "hero": {
+      "title": "Funktioner der driver din succes",
+      "subtitle": "Opdag hvordan DevSimDiensts avancerede funktioner ændrer måden du håndterer projekter, samarbejder med teams og opnår exceptionelle resultater"
+    },
+    "aiScaffolding": {
+      "title": "AI-drevet projektstruktur",
+      "description": "Lad vores AI analysere dine projektkrav og automatisk generere omfattende projektstrukturer, faser, milepæle og opgaveopdelinger. Spar timer med planlægningstid med intelligente forslag.",
+      "features": [
+        "Intelligent fase- og milepælgenerering",
+        "Automatisk opgaveopdeling og -estimering",
+        "Intelligente ressourceallokeringsforslag",
+        "Risikovurdering og mildringsplaner"
+      ]
+    },
+    "teamChat": {
+      "title": "Kontekstbevidst teamchat",
+      "description": "Integreret teamchat med AI-assistance eksklusivt for teamledere. Få intelligente indsigter, projektsammenfatninger og strategiske anbefalinger uden at forlade din arbejdsgang.",
+      "features": [
+        "Realtids teamcollaboration",
+        "AI-assistent kun for teamledere",
+        "Projektkontekstintegration",
+        "Intelligent meddelelseshåndtering"
+      ]
+    },
+    "featureGrid": {
+      "title": "Komplet projektledelsessuite",
+      "subtitle": "Alt du har brug for til at håndtere projekter fra konception til færdiggørelse",
+      "smartTaskManagement": {
+        "title": "Intelligent opgavehåndtering",
+        "description": "Intelligent opgaveprioritering, automatisk planlægning og fremskridtssporing med AI-drevne indsigter."
+      },
+      "roleBasedPermissions": {
+        "title": "Rollebaserede tilladelser",
+        "description": "Granulære adgangskontroller med teamleder-, projektleder- og medlemsroller med specifikke funktioner."
+      },
+      "advancedAnalytics": {
+        "title": "Avanceret analyse",
+        "description": "Realtids dashboards, ydelsesmetrikker og prædiktiv analyse for bedre beslutningstagning."
+      },
+      "timeTracking": {
+        "title": "Tidsregistrering",
+        "description": "Automatisk tidsregistrering med detaljerede rapporter og produktivitetsindsigter for bedre ressourcehåndtering."
+      },
+      "globalCollaboration": {
+        "title": "Globalt samarbejde",
+        "description": "Multi-tidszone støtte med asynkrone kommunikationsværktøjer og global teamkoordinering."
+      },
+      "enterpriseSecurity": {
+        "title": "Enterprise sikkerhed",
+        "description": "SOC 2-overholdelse, end-to-end-kryptering og avancerede sikkerhedsfunktioner for enterprise sindsro."
+      }
+    },
+    "cta": {
+      "title": "Oplev fremtiden for projektledelse",
+      "subtitle": "Klar til at se disse funktioner i aktion? Start din gratis prøveperiode og opdag hvordan DevSimDienst kan transformere din arbejdsgang.",
+      "startTrial": "Start gratis prøveperiode",
+      "viewPricing": "Se prisplaner"
+    }
+  },
+  "auth": {
+    "login": {
+      "title": "Velkommen tilbage",
+      "subtitle": "Log ind på din konto for at fortsætte",
+      "email": "E-mail",
+      "password": "Adgangskode",
+      "rememberMe": "Husk mig",
+      "forgotPassword": "Glemt adgangskode?",
+      "signIn": "Log ind",
+      "noAccount": "Har du ikke en konto?",
+      "signUp": "Registrer dig"
+    },
+    "register": {
+      "title": "Opret konto",
+      "subtitle": "Bliv medlem af DevSimDienst og start med at håndtere projekter smartere",
+      "name": "Fuldt navn",
+      "email": "E-mail",
+      "password": "Adgangskode",
+      "confirmPassword": "Bekræft adgangskode",
+      "agreeToTerms": "Jeg accepterer vilkårene",
+      "createAccount": "Opret konto",
+      "alreadyHaveAccount": "Har du allerede en konto?",
+      "signIn": "Log ind"
+    }
+  },
+  "dashboard": {
+    "welcome": "Velkommen tilbage",
+    "overview": "Dashboard oversigt",
+    "recentProjects": "Seneste projekter",
+    "quickActions": "Hurtighandlinger",
+    "createProject": "Opret nyt projekt",
+    "viewAllProjects": "Vis alle projekter",
+    "metrics": {
+      "totalProjects": "Total projekter",
+      "activeProjects": "Aktive projekter",
+      "completedProjects": "Færdiggjorte projekter",
+      "totalTasks": "Total opgaver",
+      "completedTasks": "Færdiggjorte opgaver",
+      "overdueTasks": "Forfaldne opgaver",
+      "totalTimeLogged": "Total registreret tid",
+      "teamMembers": "Teammedlemmer"
+    }
+  },
+  "projects": {
+    "create": {
+      "title": "Opret nyt projekt",
+      "name": "Projektnavn",
+      "description": "Projektbeskrivelse",
+      "isTeamProject": "Teamprojekt",
+      "create": "Opret projekt",
+      "cancel": "Annuller"
+    },
+    "settings": {
+      "title": "Projektindstillinger",
+      "general": "Generelt",
+      "team": "Team",
+      "permissions": "Tilladelser",
+      "delete": "Slet projekt",
+      "deleteConfirm": "Er du sikker på, at du vil slette dette projekt? Denne handling kan ikke fortrydes."
+    },
+    "phases": {
+      "title": "Projektfaser",
+      "addPhase": "Tilføj fase",
+      "phaseName": "Fasenavn",
+      "phaseDescription": "Fasebeskrivelse",
+      "startDate": "Startdato",
+      "endDate": "Slutdato"
+    }
+  },
+  "tasks": {
+    "create": {
+      "title": "Opret ny opgave",
+      "name": "Opgavenavn",
+      "description": "Opgavebeskrivelse",
+      "priority": "Prioritet",
+      "assignee": "Tildelt til",
+      "dueDate": "Forfaldsdato",
+      "phase": "Fase",
+      "create": "Opret opgave"
+    },
+    "status": {
+      "todo": "At gøre",
+      "inProgress": "I gang",
+      "review": "Gennemgang",
+      "done": "Færdig"
+    },
+    "priority": {
+      "low": "Lav",
+      "medium": "Medium",
+      "high": "Høj",
+      "urgent": "Haster"
+    }
+  },
+  "team": {
+    "members": "Teammedlemmer",
+    "invite": "Inviter medlem",
+    "role": "Rolle",
+    "roles": {
+      "owner": "Ejer",
+      "teamLead": "Teamleder",
+      "projectManager": "Projektleder",
+      "member": "Medlem"
+    },
+    "permissions": "Tilladelser",
+    "removeMember": "Fjern medlem",
+    "changeRole": "Skift rolle"
+  },
+  "analytics": {
+    "title": "Projektanalyse",
+    "overview": "Oversigt",
+    "performance": "Ydeevne",
+    "productivity": "Produktivitet",
+    "timeline": "Tidslinje",
+    "team": "Team",
+    "metrics": {
+      "completionRate": "Færdiggørelsesgrad",
+      "timeLogged": "Registreret tid",
+      "productivity": "Produktivitet",
+      "riskScore": "Risikoscore"
+    }
+  },
+  "chat": {
+    "title": "Teamchat",
+    "placeholder": "Skriv din besked...",
+    "send": "Send",
+    "attachments": "Vedhæftninger",
+    "mentions": "Nævnelser",
+    "online": "Online",
+    "offline": "Offline"
+  },
+  "timeTracking": {
+    "title": "Tidsregistrering",
+    "startTimer": "Start timer",
+    "stopTimer": "Stop timer",
+    "pauseTimer": "Pause timer",
+    "resumeTimer": "Genoptag timer",
+    "addEntry": "Tilføj tidsregistrering",
+    "editEntry": "Rediger tidsregistrering",
+    "description": "Beskrivelse",
+    "billable": "Fakturerbar",
+    "hourlyRate": "Timeløn",
+    "duration": "Varighed",
+    "summary": "Sammenfatning",
+    "reports": "Rapporter"
+  },
+  "ai": {
+    "assistant": "AI-assistent",
+    "scaffolding": "AI-struktur",
+    "smartPrioritization": "Intelligent prioritering",
+    "autoScheduling": "Automatisk planlægning",
+    "insights": "AI-indsigter",
+    "generate": "Generer",
+    "analyze": "Analyser",
+    "optimize": "Optimaliser"
+  },
+  "notifications": {
+    "title": "Meddelelser",
+    "all": "Alle",
+    "unread": "Ulæste",
+    "markAsRead": "Marker som læst",
+    "markAllAsRead": "Marker alle som læste",
+    "clearAll": "Ryd alle"
+  },
+  "errors": {
+    "general": "Noget gik galt. Prøv igen.",
+    "network": "Netværksfejl. Tjek din forbindelse.",
+    "unauthorized": "Du er ikke autoriseret til at udføre denne handling.",
+    "notFound": "Den ønskede ressource blev ikke fundet.",
+    "validation": "Tjek dine inddata og prøv igen.",
+    "server": "Serverfejl. Prøv igen senere."
+  },
+  "success": {
+    "projectCreated": "Projekt oprettet succesfuldt",
+    "projectUpdated": "Projekt opdateret succesfuldt",
+    "projectDeleted": "Projekt slettet succesfuldt",
+    "taskCreated": "Opgave oprettet succesfuldt",
+    "taskUpdated": "Opgave opdateret succesfuldt",
+    "taskDeleted": "Opgave slettet succesfuldt",
+    "memberInvited": "Teammedlem inviteret succesfuldt",
+    "memberRemoved": "Teammedlem fjernet succesfuldt",
+    "roleUpdated": "Rolle opdateret succesfuldt"
+  }
+}
